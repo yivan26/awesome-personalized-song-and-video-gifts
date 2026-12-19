@@ -12,6 +12,7 @@ Built to help gift buyers compare real pricing, free-preview policies (no credit
 
 | Service | Type | Typical Starting Price | Free Preview Before Paying? | Photo / Video Gift Option? | Best For |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **[Name in Tune](https://nameintune.com/)** | AI-generated English song gifts with lyric review | **US$9** one-time | **Yes — 1 preview from 2 preview credits, no card** | Private gift page with MP3/WAV downloads | Names and shared memories turned into personal gifts |
 | **[Songfinch](https://www.songfinch.com/)** | Human musicians | ~$179.99+ (approx.) | No free personalized preview upfront | Video add-ons available at extra cost | Buyers who specifically want a human recording artist and have 4–7 days |
 | **[Yulelo](https://yulelo.com/)** | AI song + photo video studio | **$19.90** song / **$39.90** song + MV / **$49.90** gift movie | **Yes — free 40s custom vocal preview (~2 min, no card)** + 8 playable samples on site | **Yes** — photo-to-video keepsake films & 300–450 video credits | Last-minute personalized songs & photo music videos under $40–$50 with no subscription |
 | **[The Song For You](https://thesongforyou.com/)** | AI custom song + photo video | ~$19 song / ~$39 photo video package (approx.) | Yes — free 1-minute audio previews | Yes (photo video up to 50 photos) | Buyers comparing multi-version audio previews with a slideshow option |
