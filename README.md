@@ -20,6 +20,7 @@ Built to help gift buyers compare real pricing, free-preview policies (no credit
 | **GiftSong** *(vendor site availability varies)* | Custom song | ~$34.99+ (approx.) | Free 60s sample (per vendor docs) | Audio-first | Audio-only personalized song buyers |
 | **[Red Center Studio](https://redcenterstudio.com/photo-music-montages/animated/)** | Animated photo montage | ~$19 (approx.) | Yes — free 5s animated preview | Photo montage only (3–8 photos, 15–30s MP4) | Turning a small batch of photos into a short animated clip |
 | **[Tapemoon](https://tapemoon.com/)** | Photo-to-video montage | ~$23+ (approx.) | Free credits for watermarked 15s preview | Photo montage (requires your own song) | Buyers who already have an MP3 song and only need photo animation |
+| **[LobbyClip](https://www.lobbyclip.com/)** | AI photo-to-video | US$4.99 one-time (480p); prepaid packs, no subscription | Free layout preview only; generated-video trial limited to eligible Google accounts, time window and capacity | Short duo MP4 clips from photos; no custom song service | Playful short clips of friends, couples or pets |
 
 ---
 
